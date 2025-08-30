@@ -1,0 +1,29 @@
+{
+  "name": "sistema-premiacao",
+  "version": "1.0.0",
+  "description": "Sistema completo para gerenciar catálogo de premiação com clientes, participantes e resgates",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000",
+    "dev": "npx http-server . -p 3000 -c-1",
+    "build": "echo 'Build não necessário para projeto estático'",
+    "vercel-build": "echo 'Build concluído'"
+  },
+  "keywords": [
+    "premiacao",
+    "sistema",
+    "gestao",
+    "clientes",
+    "participantes",
+    "resgates",
+    "dashboard"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
